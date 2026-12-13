@@ -1,1 +1,131 @@
-index.html
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fffdfd">
+<title>Happy Birthday, Riya!</title>
+<style>
+  :root {
+    --paper: #fffdfd;
+    --white: #ffffff;
+    --pink: #f8dce7;
+    --pink-deep: #d985a5;
+    --ink: #51434a;
+    --muted: #927f88;
+    --line: #f1e5e9;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; color: var(--ink); background:
+      radial-gradient(circle at 8% 8%, #fff0f5 0, transparent 24rem),
+      radial-gradient(circle at 95% 38%, #fff5f7 0, transparent 22rem),
+      var(--paper);
+    font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  }
+  .wrap { width: min(100% - 32px, 720px); margin: 0 auto; }
+  .hero { min-height: 92svh; display: grid; place-items: center; text-align: center; padding: 56px 0 48px; position: relative; }
+  .eyebrow { color: var(--pink-deep); letter-spacing: .18em; text-transform: uppercase; font-size: .72rem; font-weight: 800; }
+  h1 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(3.5rem, 16vw, 7rem); line-height: .98; margin: 18px 0 14px; color: #604b55; }
+  .subtitle { color: var(--muted); font-size: 1.02rem; line-height: 1.7; max-width: 430px; margin: 0 auto 28px; }
+  .flower { font-size: 2rem; letter-spacing: .3em; color: var(--pink-deep); }
+  .btn { border: 0; border-radius: 999px; padding: 14px 23px; background: var(--pink); color: #654b57; font-weight: 800; font-size: .95rem; cursor: pointer; box-shadow: 0 7px 22px #eacbd7aa; transition: transform .2s, background .2s; }
+  .btn:hover { transform: translateY(-2px); background: #f4cbdc; }
+  section { padding: 58px 0; }
+  .section-label { text-align: center; color: var(--pink-deep); text-transform: uppercase; letter-spacing: .16em; font-size: .7rem; font-weight: 800; }
+  h2 { text-align: center; font: 500 clamp(2rem, 8vw, 3rem)/1.1 Georgia, serif; margin: 10px 0 14px; }
+  .intro { text-align: center; color: var(--muted); line-height: 1.7; max-width: 490px; margin: 0 auto 28px; }
+  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+  .photo {
+    min-height: 190px; padding: 12px; background: white; border: 1px solid var(--line);
+    border-radius: 9px; box-shadow: 0 8px 24px #7553610d; transform: rotate(-1deg);
+  }
+  .photo:nth-child(2) { transform: rotate(1.3deg); }
+  .photo:nth-child(3) { transform: rotate(.8deg); }
+  .photo:nth-child(4) { transform: rotate(-1.2deg); }
+  .photo-art { height: 142px; border-radius: 5px; display: grid; place-items: center; background: linear-gradient(145deg,#fff3f7,#fff); color: #c78ba2; font-size: 2rem; }
+  .photo p { margin: 10px 2px 2px; text-align: center; font: italic .95rem Georgia, serif; color: #806b75; }
+  .note { background: white; border: 1px solid var(--line); border-radius: 22px; padding: 26px 22px; box-shadow: 0 12px 34px #7553610d; line-height: 1.8; }
+  .note p { margin: 0 0 13px; }
+  .note p:last-child { margin-bottom: 0; }
+  .cake { text-align: center; font-size: 4rem; margin: 18px 0; }
+  .reveal-wrap { text-align: center; }
+  #surprise { display: none; margin: 22px auto 0; max-width: 480px; padding: 22px; background: #fff; border: 1px dashed #e8b8cb; border-radius: 18px; line-height: 1.7; }
+  #surprise.show { display: block; animation: pop .45s ease both; }
+  footer { text-align: center; color: #a28e97; padding: 20px 0 44px; font-size: .82rem; }
+  .tiny { color: var(--pink-deep); }
+  @keyframes pop { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+  @media (max-width: 420px) {
+    .gallery { gap: 10px; }
+    .photo { min-height: 166px; padding: 9px; }
+    .photo-art { height: 120px; }
+  }
+  @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="flower" aria-hidden="true">✿ ♡ ✿</div>
+      <div class="eyebrow">A tiny corner of the internet, just for you</div>
+      <h1>Happy Birthday,<br>Riya!</h1>
+      <p class="subtitle">Today is all about you. So take a breath, enjoy the attention, and pretend you're surprised. ♡</p>
+      <button class="btn" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="memories">
+      <div class="wrap">
+        <div class="section-label">The memory lane</div>
+        <h2>Bestie moments</h2>
+        <p class="intro">A little space for the pictures, the laughs, and the memories that deserve their own spotlight.</p>
+        <div class="gallery">
+          <div class="photo"><div class="photo-art">📸</div><p>Insert a favourite photo</p></div>
+          <div class="photo"><div class="photo-art">🌷</div><p>A moment worth keeping</p></div>
+          <div class="photo"><div class="photo-art">♡</div><p>Certified bestie energy</p></div>
+          <div class="photo"><div class="photo-art">✨</div><p>More memories, please</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">A birthday note</div>
+        <h2>For you, Riya</h2>
+        <div class="note">
+          <p>Happy birthday to a truly one-of-a-kind human!</p>
+          <p>May your day be full of your favourite things, your camera roll get some excellent new content, and your cake slice be suspiciously generous.</p>
+          <p>Keep being wonderfully you. The world would be considerably less entertaining without you in it.</p>
+          <p class="tiny">Lots of love and birthday wishes ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap reveal-wrap">
+        <div class="section-label">One last thing</div>
+        <h2>Make a wish!</h2>
+        <div class="cake" aria-hidden="true">🎂</div>
+        <p class="intro">Your official reminder that today, calories don't count and you are allowed to be extra.</p>
+        <button class="btn" id="revealBtn" onclick="revealSurprise()">Tap for one last surprise ♡</button>
+        <div id="surprise" aria-live="polite">
+          <strong>Birthday rule #1:</strong><br>
+          You must accept compliments, enjoy the cake, and have an absolutely lovely year ahead. No arguments. ♡
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with ♡ for Riya · Happy Birthday!</footer>
+  <script>
+    function revealSurprise() {
+      const box = document.getElementById('surprise');
+      box.classList.add('show');
+      document.getElementById('revealBtn').textContent = 'Surprise unlocked ♡';
+      document.getElementById('revealBtn').disabled = true;
+    }
+  </script>
+</body>
+</html>
